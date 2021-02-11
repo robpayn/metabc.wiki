@@ -1,4 +1,4 @@
-### The following is a link to an MS Word document on Google Drive with notes on the mathematics underlying the model calculations
+The following is a link to an MS Word document on Google Drive with notes on the mathematics underlying the model calculations
 
 [Notes on mathematics](https://drive.google.com/file/d/1pcLzQ9bPqAyc-TPiIAjkpWI9GTl8YxFU/view?usp=sharing)
 
