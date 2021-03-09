@@ -6,12 +6,11 @@ Note that this is direct link to the working version of the document, so it is l
 
 Example of using R devtools package to install the branch with the current test version. Note that this package requires that devtools have access to a C++ compiler (e.g. devtools on Windows needs access to an installation of RTools).
 
-`
-devtools::install_github(
-   repo = "robpayn/metabc",
-   ref = "test_v0.1",
-   subdir = "pkg",
-   force = TRUE,
-   build = TRUE
-)
-`
+    devtools::install_github(
+      repo = "robpayn/metabc",
+      ref = "test_v0.1",
+      subdir = "pkg",
+      force = TRUE,
+      build = TRUE
+    )
+
