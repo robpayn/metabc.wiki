@@ -14,3 +14,5 @@ Example of using R devtools package to install the branch with the current test 
       build = TRUE
     )
 
+This material is based upon work supported in part by the National Science Foundation EPSCoR Cooperative Agreement OIA-1757351.
+Support for development of this software was also provided by a grant from the NSF DEB-LTREB program, award number 1655198.
