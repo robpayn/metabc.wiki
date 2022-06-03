@@ -14,7 +14,7 @@ Example of using R devtools package to install the branch with the current test 
       build = TRUE
     )
 
-The package **dictools ** is necessary to run DIC models
+The package **dictools** is necessary to run DIC models
 
     devtools::install_github(
       repo = "robpayn/dictools",
